@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>梁冠豪｜作品集</title>
+  <meta name="description" content="梁冠豪作品集：IP 操盘增长曲线与代表成片、6 条 AI 内容生产工作流、12+ 套专属 Skill 与 7 大自研工具真机截图、AIGC 与 Remotion 动效成品。"/>
+  <meta property="og:title" content="梁冠豪｜AI+IP 操盘手作品集"/>
+  <meta property="og:description" content="真实增长曲线 · 代表成片与原链 · AI 工作流与工具真机截图 · AIGC 与代码化包装成品"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="assets/images/01_jingxi_bw.png"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111111'/><rect x='7' y='13' width='18' height='6' fill='%23C93B2B'/></svg>"/>
+  <style>
+:root {
+  --bg: #FFFFFF;
+  --surface: #FAFAFA;
+  --border: #E6E6E6;
+  --border-dark: #111111;
+  --ink: #111111;
+  --text: #333333;
+  --muted: #6E6E6E;
+  --accent: #C93B2B;
+  --accent-soft: #FFF5F4;
+  --radius: 8px;
+  --maxw: 1060px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  font-size: 15.5px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--ink); text-decoration: none; border-bottom: 1px solid #CCCCCC; transition: all .18s ease; }
+a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* Sticky Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255,255,255,0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+  max-width: var(--maxw); margin: 0 auto; padding: 0 24px;
+  height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.brand {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 16px; font-weight: 800; color: var(--ink); letter-spacing: .04em;
+  border: none; flex-shrink: 0;
+}
+.brand::before { content: ""; width: 14px; height: 4px; background: var(--accent); display: inline-block; }
+.nav { display: flex; align-items: center; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a {
+  font-size: 14px; font-weight: 600; color: var(--muted); border: none;
+  padding: 18px 0; position: relative; white-space: nowrap;
+}
+.nav a:hover, .nav a.active { color: var(--ink); }
+.nav a.active::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--accent);
+}
+.btn-print {
+  font-size: 13px; font-weight: 600; color: var(--ink); background: var(--bg);
+  border: 1px solid #D4D4D4; border-radius: 5px; padding: 6px 12px; cursor: pointer;
+  flex-shrink: 0; transition: all .15s;
+}
+.btn-print:hover { border-color: var(--ink); background: var(--ink); color: #FFF; }
+
+/* Layout */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 42px 24px 88px; }
+
+/* Hero / Intro */
+.hero { padding-bottom: 36px; border-bottom: 2px solid var(--ink); margin-bottom: 52px; }
+.hero-kicker {
+  font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--accent);
+  text-transform: uppercase; margin-bottom: 10px;
+}
+.hero h1 { font-size: 36px; font-weight: 800; color: var(--ink); letter-spacing: -.01em; margin-bottom: 12px; line-height: 1.25; }
+.hero-lead { font-size: 16px; color: var(--muted); max-width: 780px; margin-bottom: 26px; }
+.toc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.toc-card {
+  display: block; background: var(--surface); border: 1px solid var(--border);
+  border-top: 2px solid var(--ink); border-radius: 6px; padding: 14px 16px;
+  transition: transform .15s, border-color .15s;
+}
+.toc-card:hover { transform: translateY(-2px); border-top-color: var(--accent); border-color: #CCCCCC; }
+.toc-num { font-size: 12px; font-weight: 800; color: var(--accent); letter-spacing: .06em; margin-bottom: 5px; }
+.toc-title { font-size: 15px; font-weight: 750; color: var(--ink); margin-bottom: 4px; line-height: 1.35; }
+.toc-sub { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+
+/* Sections */
+section { margin-bottom: 72px; scroll-margin-top: 76px; }
+.sec-head {
+  display: flex; align-items: baseline; gap: 14px;
+  padding-bottom: 14px; border-bottom: 2px solid var(--ink); margin-bottom: 26px;
+}
+.sec-num { font-size: 14px; font-weight: 800; color: var(--accent); letter-spacing: .08em; flex-shrink: 0; }
+.sec-head h2 { font-size: 26px; font-weight: 800; color: var(--ink); line-height: 1.3; }
+
+h3.subsec {
+  font-size: 19.5px; font-weight: 800; color: var(--ink);
+  margin: 38px 0 12px; padding-left: 12px; border-left: 3px solid var(--ink);
+  line-height: 1.35;
+}
+h3.subsec.hot { border-left-color: var(--accent); }
+h4.minititle { font-size: 15.5px; font-weight: 750; color: var(--ink); margin: 24px 0 10px; }
+p.note { margin-bottom: 16px; color: var(--text); }
+p.note b { color: var(--ink); }
+
+/* Figures & Images */
+figure.img-fig {
+  margin: 18px 0 22px; background: var(--bg);
+  border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+}
+figure.img-fig img {
+  display: block; width: 100%; height: auto; cursor: zoom-in;
+  transition: opacity .15s;
+}
+figure.img-fig img:hover { opacity: 0.94; }
+figure.img-fig figcaption {
+  padding: 10px 14px; font-size: 13px; color: var(--muted);
+  background: var(--surface); border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+figure.img-fig figcaption .zoom-hint { font-size: 11.5px; color: #999; flex-shrink: 0; }
+
+/* Grids */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 18px 0 22px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 18px 0 22px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0 22px; }
+.grid-58-42 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; align-items: start; margin: 18px 0 22px; }
+.grid-2 figure.img-fig, .grid-3 figure.img-fig, .grid-4 figure.img-fig, .grid-58-42 figure.img-fig { margin: 0; }
+
+/* Video Cards */
+.video-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  overflow: hidden; margin: 18px 0 22px;
+}
+.grid-2 .video-card, .grid-58-42 .video-card { margin: 0; }
+.video-head {
+  padding: 11px 15px; border-bottom: 1px solid var(--border); background: var(--bg);
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+}
+.video-head b { font-size: 14.5px; color: var(--ink); }
+.video-badge {
+  font-size: 11.5px; font-weight: 700; color: var(--accent);
+  background: var(--accent-soft); padding: 2px 8px; border-radius: 4px; flex-shrink: 0;
+}
+.video-stage { background: #0E0E0E; display: flex; justify-content: center; align-items: center; }
+.video-stage video { display: block; width: 100%; max-height: 520px; background: #000; }
+.video-stage.portrait video { max-height: 460px; width: auto; max-width: 100%; }
+.video-foot { padding: 9px 15px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--border); }
+
+/* Tables */
+.table-wrap { overflow-x: auto; margin: 16px 0 22px; border: 1px solid var(--border); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--bg); }
+th, td { text-align: left; padding: 12px 15px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { background: var(--surface); font-weight: 750; color: var(--ink); white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+td b { color: var(--ink); }
+td .hot-num { color: var(--accent); font-weight: 800; }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12.5px; background: #F2F2F2; color: var(--ink);
+  padding: 2px 6px; border-radius: 4px;
+}
+
+/* Code Block */
+.code-box {
+  margin: 18px 0 24px; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+}
+.code-head {
+  background: var(--surface); border-bottom: 1px solid var(--border);
+  padding: 9px 14px; font-size: 12.5px; font-weight: 600; color: var(--muted);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.code-box pre {
+  padding: 16px 18px; overflow-x: auto; background: #FFFFFF;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 13px; line-height: 1.65; color: #222222;
+}
+.code-box pre code { background: none; padding: 0; font-size: inherit; }
+
+/* Callout Footer */
+.callout-end {
+  background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--ink);
+  border-radius: 6px; padding: 18px 22px; margin-top: 32px;
+}
+.callout-end b { color: var(--ink); }
+.page-footer {
+  margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; font-size: 13px; color: var(--muted);
+}
+
+/* Lightbox Modal */
+.lightbox {
+  position: fixed; inset: 0; z-index: 999; background: rgba(12,12,12,0.92);
+  display: none; flex-direction: column; align-items: center; justify-content: center;
+  padding: 28px;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 94vw; max-height: 82vh; object-fit: contain; border-radius: 4px; background: #FFF; }
+.lightbox-cap { color: #E5E5E5; font-size: 14px; margin-top: 14px; text-align: center; max-width: 820px; }
+.lightbox-close {
+  position: fixed; top: 18px; right: 24px; width: 40px; height: 40px;
+  border-radius: 50%; border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(0,0,0,0.4); color: #FFF; font-size: 22px; cursor: pointer;
+}
+.lightbox-nav {
+  position: fixed; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(0,0,0,0.45); color: #FFF; font-size: 20px; cursor: pointer;
+}
+.lightbox-prev { left: 20px; }
+.lightbox-next { right: 20px; }
+
+
+html, body { overflow-x: hidden; max-width: 100%; }
+.wrap, section, .hero, .toc-card, .grid-2 > *, .grid-3 > *, .grid-58-42 > *, .table-wrap, .code-box { min-width: 0; max-width: 100%; }
+
+
+/* Responsive */
+@media (max-width: 820px) {
+  .toc-grid { grid-template-columns: repeat(2, 1fr); }
+  .grid-2, .grid-3, .grid-58-42 { grid-template-columns: 1fr; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .hero h1 { font-size: 28px; }
+  .sec-head h2 { font-size: 21px; }
+  .btn-print { display: none; }
+}
+@media (max-width: 640px) {
+  .topbar-inner { padding: 0 14px; height: 52px; }
+  .brand { font-size: 14.5px; }
+  .nav { gap: 14px; }
+  .wrap { padding: 26px 16px 64px; }
+  .toc-grid { grid-template-columns: 1fr; gap: 10px; }
+  .sec-head { flex-direction: column; gap: 4px; }
+  .sec-head h2 { font-size: 20px; }
+}
+@media print {
+  .topbar, .lightbox, .zoom-hint { display: none !important; }
+  .wrap { padding: 0; max-width: 100%; }
+  figure.img-fig, .video-card, .table-wrap { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand">梁冠豪｜作品集</a>
+    <nav class="nav" id="mainNav">
+      <a href="#part1" class="active">01 做过的 IP</a>
+      <a href="#part2">02 AI 工作流</a>
+      <a href="#part3">03 工具与 Skill</a>
+      <a href="#part4">04 AI 成片选映</a>
+    </nav>
+    <button class="btn-print" onclick="window.print()">打印 / 存 PDF</button>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <div class="hero">
+    <div class="hero-kicker">Portfolio · Online Edition</div>
+    <h1>梁冠豪｜作品集</h1>
+    <p class="hero-lead">简历里写过的履历和总数据这里不再重复。这份页面只放简历装不下的实物：真实走势曲线、代表成片与抖音原链、我搭的 AI 工作流与工具真机截图，以及可直接播放的 AI 成品。<b>点击任意图片可全屏放大。</b></p>
+    <div class="toc-grid">
+      <a class="toc-card" href="#part1">
+        <div class="toc-num">PART 01</div>
+        <div class="toc-title">做过的 IP</div>
+        <div class="toc-sub">它栖湾 · 中国舞董老师 · 广西舞研：走势曲线、原片与关键决定</div>
+      </a>
+      <a class="toc-card" href="#part2">
+        <div class="toc-num">PART 02</div>
+        <div class="toc-title">我的 AI 工作流</div>
+        <div class="toc-sub">6 条流跑出的结果 · 0→1 商业调研起盘流 · 五步制片流</div>
+      </a>
+      <a class="toc-card" href="#part3">
+        <div class="toc-num">PART 03</div>
+        <div class="toc-title">AI 工具与 Skill</div>
+        <div class="toc-sub">技术栈 · 12+ 套 Skill 与 Markdown 规范 · 7 个工具真机截图</div>
+      </a>
+      <a class="toc-card" href="#part4">
+        <div class="toc-num">PART 04</div>
+        <div class="toc-title">AIGC 与 AI 成片</div>
+        <div class="toc-sub">24 秒横屏《蛋蛋》+ 17 张母资产库 · 动效口播 · 数字人 · 人物长片</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= PART 1 ================= -->
+  <section id="part1">
+    <div class="sec-head">
+      <span class="sec-num">PART 01</span>
+      <h2>做过的 IP：增长曲线、原片与关键决定</h2>
+    </div>
+
+    <h3 class="subsec hot">1.1 IP 1｜它栖湾（从 9 条试拍到 3 主号分工）</h3>
+    <p class="note">前期先用 9 条《湾湾送别记》试拍跑通纪实方向，2026 年春节后和主理人定下「全程第一视角」，把三个主要账号拆开打：<b>京西</b>做第一视角告别建立信任，<b>丁丁</b>做公益回访和品牌联名，<b>官方号</b>承接流程、费用和本地咨询。</p>
+
+    <figure class="img-fig">
+  <img src="assets/images/01_jingxi_bw.png" alt="京西 2026.03–10 逐月播放走势与稳定期分布（自制复盘曲线）" loading="lazy" data-zoom="1" data-caption="京西 2026.03–10 逐月播放走势与稳定期分布（自制复盘曲线）"/>
+  <figcaption><span>京西 2026.03–10 逐月播放走势与稳定期分布（自制复盘曲线）</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    <figure class="img-fig">
+  <img src="assets/images/fs_matrix.jpg" alt="它栖湾矩阵分工：三个主号各干各的，不互相抢定位" loading="lazy" data-zoom="1" data-caption="它栖湾矩阵分工：三个主号各干各的，不互相抢定位"/>
+  <figcaption><span>它栖湾矩阵分工：三个主号各干各的，不互相抢定位</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <h4 class="minititle">播放量原片核验（联网点击直达抖音原片）</h4>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>作品原片</th><th>播放与互动</th><th>我当时做了什么决定</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7665262249866464564" target="_blank" rel="noopener noreferrer">《你的体温逐渐消散，我对你的爱依旧炙热》 ↗</a></td>
+            <td><span class="hot-num">1,540.8 万播放</span><br/>101.4 万赞 · 40.2 万转发</td>
+            <td>两小时跟拍没按时间平铺，挑了三段和「睡觉」有关的原声，把旧枕头留到最后。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7636673760111709486" target="_blank" rel="noopener noreferrer">《我退休12年，你也陪了我12年》 ↗</a></td>
+            <td><span class="hot-num">1,249.9 万播放</span></td>
+            <td>抓老人和老狗十二年互相陪伴的对照，这条直接把账号带进 48 天破万粉。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7658585668632792370" target="_blank" rel="noopener noreferrer">《20岁的小狗，今天去汪星了》 ↗</a></td>
+            <td><b>828.8 万播放</b></td>
+            <td>围着「称呼 + 旧物件」追问，验证这套第一视角告别拍法可以稳定复刻。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7693476336718843174" target="_blank" rel="noopener noreferrer">《知道你想妈妈了，去找妈妈吧》 ↗</a></td>
+            <td><b>800.9 万播放</b></td>
+            <td>9 月流量回落后收掉花哨剪辑，重新回到克制的现场原声，10 月再次拉回 800 万+。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7657898196542164234" target="_blank" rel="noopener noreferrer">《带了200斤思宝狗粮重返东子小院》 ↗</a></td>
+            <td><b>22.7 万播放 · 2.9 万赞</b></td>
+            <td>品牌送粮没拍成硬广，拍成「第二次回访」，中段留出救助人比上次更爱笑的变化。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2">
+      <div class="video-card">
+  <div class="video-head"><b>京西千万爆款｜《你的体温逐渐消散》</b><span class="video-badge">1,540.8 万播放</span></div>
+  <div class="video-stage portrait">
+    <video controls playsinline preload="metadata" poster="assets/posters/v01_jingxi_1540w.jpg">
+      <source src="assets/videos/v01_jingxi_1540w.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v01_jingxi_1540w.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">首月播放 1,540.8 万、点赞 101.4 万、转发 40.2 万</div>
+</div>
+      <div class="video-card">
+  <div class="video-head"><b>丁丁×思宝联名｜《重返东子小院》</b><span class="video-badge">品牌公益联名</span></div>
+  <div class="video-stage portrait">
+    <video controls playsinline preload="metadata" poster="assets/posters/v02_dingding_sibao.jpg">
+      <source src="assets/videos/v02_dingding_sibao.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v02_dingding_sibao.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">22.7 万播放、2.9 万赞，品牌曝光与账号调性兼顾</div>
+</div>
+    </div>
+
+    <figure class="img-fig">
+  <img src="assets/images/fs_sleep.jpg" alt="《你的体温逐渐消散》剪辑拆解：三段「睡觉」原声怎么一步步推到旧枕头" loading="lazy" data-zoom="1" data-caption="《你的体温逐渐消散》剪辑拆解：三段「睡觉」原声怎么一步步推到旧枕头"/>
+  <figcaption><span>《你的体温逐渐消散》剪辑拆解：三段「睡觉」原声怎么一步步推到旧枕头</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <p class="note"><b>官方号本地承接：</b>把评论和私信里问得最多的流程、费用、公益名额做成固定图文和短片，主号起量后直接把北京本地家长往这儿接。</p>
+    <div class="grid-3">
+      <figure class="img-fig">
+  <img src="assets/images/fs_official_1.jpg" alt="官方号｜服务流程" loading="lazy" data-zoom="1" data-caption="官方号｜服务流程"/>
+  <figcaption><span>官方号｜服务流程</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/fs_official_2.jpg" alt="官方号｜费用说明" loading="lazy" data-zoom="1" data-caption="官方号｜费用说明"/>
+  <figcaption><span>官方号｜费用说明</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/fs_official_3.jpg" alt="官方号｜公益送别" loading="lazy" data-zoom="1" data-caption="官方号｜公益送别"/>
+  <figcaption><span>官方号｜公益送别</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    </div>
+
+    <h3 class="subsec hot">1.2 IP 2｜中国舞董老师（成熟号改版与高收藏跟练）</h3>
+    <p class="note">接手前账号多拍课堂记录。我看完入职前 51 条作品，把选题收窄到单个动作卡点，改成「边示范边讲解」并借墙面、椅子做参照，让观众看完想收藏回家练，再用师训答疑把这批精准人群导向线下课。</p>
+
+    <figure class="img-fig">
+  <img src="assets/images/02_dong_bw.png" alt="董老师 15 个月逐月走势与改版前后结构对比（自制复盘图表）" loading="lazy" data-zoom="1" data-caption="董老师 15 个月逐月走势与改版前后结构对比（自制复盘图表）"/>
+  <figcaption><span>董老师 15 个月逐月走势与改版前后结构对比（自制复盘图表）</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <h4 class="minititle">播放量与线索原片核验（联网点击直达抖音原片）</h4>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>作品原片</th><th>播放与互动</th><th>怎么改的 / 起什么作用</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7471931989684129036" target="_blank" rel="noopener noreferrer">《横叉差一点还扣胯？》 ↗</a></td>
+            <td><span class="hot-num">222.0 万播放 · 3.94 万收藏</span><br/>收藏点赞比 &gt; 90%</td>
+            <td>从泛题「横叉下不去」收窄到「差一点还扣胯」，靠墙先站再落地示范，错在哪一眼看懂。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7443795137483885875" target="_blank" rel="noopener noreferrer">《前腿硬怎么练》 ↗</a></td>
+            <td><b>148.4 万播放 · 1.89 万收藏</b></td>
+            <td>抓舞蹈生最普遍的基本功卡点，把 12 月单月播放拉到 367.6 万。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7398134230405926195" target="_blank" rel="noopener noreferrer">《小火苗师训营深度解答》 ↗</a></td>
+            <td><b>23.9 万播放 · 186 条评论</b></td>
+            <td>照着销售一线反馈拍答疑，讲清楚谁来教、学什么，评论区直接冒出各地老师问开班时间。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7525648811323116839" target="_blank" rel="noopener noreferrer">《北京七天特训》 ↗</a></td>
+            <td><b>19.7 万播放 · 135 条评论</b></td>
+            <td>先教动作再在文案和结尾带出集训班，配合暑期线下招生。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-58-42">
+      <figure class="img-fig">
+  <img src="assets/images/fs_dong_change.jpg" alt="同一个横叉题，改版前后怎么拍：把泛记录改成贴墙单点纠错" loading="lazy" data-zoom="1" data-caption="同一个横叉题，改版前后怎么拍：把泛记录改成贴墙单点纠错"/>
+  <figcaption><span>同一个横叉题，改版前后怎么拍：把泛记录改成贴墙单点纠错</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <div class="video-card">
+  <div class="video-head"><b>代表作｜《横叉差一点还扣胯？》</b><span class="video-badge">222 万播放</span></div>
+  <div class="video-stage portrait">
+    <video controls playsinline preload="metadata" poster="assets/posters/v03_dong_222w.jpg">
+      <source src="assets/videos/v03_dong_222w.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v03_dong_222w.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">3.94 万收藏 · 收藏点赞比超过 90%</div>
+</div>
+    </div>
+
+    <h3 class="subsec">1.3 广西舞研（艺考号代表作原链）</h3>
+    <p class="note">艺考机构号容易拍成流水账喜报。我换成了考场真实意外、练功房日常和模拟省考预演，学生爱转发，家长也能提前看懂考试流程。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>作品原片（点击直达抖音）</th><th>可核数据</th><th>切口思路</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7202179110699945271" target="_blank" rel="noopener noreferrer">《剧目音乐出现意外一定不要气馁》 ↗</a></td>
+            <td><b>68.6 万播放 · 5,496 赞</b></td>
+            <td>考场音乐突发故障，跟着考生拍完临场应对，靠真实悬念拉满完播。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7282328742217747746" target="_blank" rel="noopener noreferrer">《舞蹈生的多功能垫子》 ↗</a></td>
+            <td><b>54.8 万播放</b></td>
+            <td>从练功房天天用的一块垫子切入共同记忆，自然转发高。</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.douyin.com/video/7287163707736526095" target="_blank" rel="noopener noreferrer">《艺考倒计时 60 天》 ↗</a></td>
+            <td><b>12.97 万播放 · 1,812 分享</b></td>
+            <td>把模拟省考拍成一次考前预演，直接回答考生和家长最担心的流程问题。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= PART 2 ================= -->
+  <section id="part2">
+    <div class="sec-head">
+      <span class="sec-num">PART 02</span>
+      <h2>我的 AI 工作流：有什么流、跑出什么结果</h2>
+    </div>
+    <p class="note">我不把操作步骤复刻成说明书，只列清楚我针对内容生产搭了哪 6 条工作流、每条流出了什么成绩。这套东西不只是我自己省时间，<b>把规则写进 Obsidian 和 Markdown Skill 后，新编导进组照着跑，一周内就能按同一套标准出片</b>。</p>
+
+    <figure class="img-fig">
+  <img src="assets/images/03_workflow_bw.png" alt="我搭的 6 条 AI 工作流与实际跑出的结果" loading="lazy" data-zoom="1" data-caption="我搭的 6 条 AI 工作流与实际跑出的结果"/>
+  <figcaption><span>我搭的 6 条 AI 工作流与实际跑出的结果</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <h3 class="subsec hot">2.1 新项目 0→1 起盘流：商业调研 → 竞品拆解 → 搭专属 Skill 出成品</h3>
+    <p class="note">接手一个新公司或新 IP，我不会上来就拍脑袋写脚本。先按顺序摸清自己、行业大盘和人群，<b>自己筛完真标杆链接再交给 AI 拆竞品</b>，把结论做成交互式 HTML 调研报告，再照着这套结论去搭这个账号的选题、文案、剪辑和封面标题 Skill，最后稳定出片。</p>
+
+    <figure class="img-fig">
+  <img src="assets/images/04_biz_flow_bw.png" alt="商业全案两步法：从摸清自己、大盘、人群和竞品，到搭账号 4 阶专属 Skill 出成品" loading="lazy" data-zoom="1" data-caption="商业全案两步法：从摸清自己、大盘、人群和竞品，到搭账号 4 阶专属 Skill 出成品"/>
+  <figcaption><span>商业全案两步法：从摸清自己、大盘、人群和竞品，到搭账号 4 阶专属 Skill 出成品</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    <figure class="img-fig">
+  <img src="assets/images/07_competitor_insights_bw.png" alt="真实产出摘录｜它栖湾 90 竞品 + 4 大标杆 + 23 条爆款深度拆解核心业务判断" loading="lazy" data-zoom="1" data-caption="真实产出摘录｜它栖湾 90 竞品 + 4 大标杆 + 23 条爆款深度拆解核心业务判断"/>
+  <figcaption><span>真实产出摘录｜它栖湾 90 竞品 + 4 大标杆 + 23 条爆款深度拆解核心业务判断</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <h3 class="subsec">2.2 单片制片流：以《舞蹈人物故事》为例的五步流程</h3>
+    <figure class="img-fig">
+  <img src="assets/images/05_dance_pipeline_bw.png" alt="人物长片五步流程：AI 干提速和核查的活，史实、样片、原声留白和终审归我自己盯" loading="lazy" data-zoom="1" data-caption="人物长片五步流程：AI 干提速和核查的活，史实、样片、原声留白和终审归我自己盯"/>
+  <figcaption><span>人物长片五步流程：AI 干提速和核查的活，史实、样片、原声留白和终审归我自己盯</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <h3 class="subsec">2.3 跑在本地的真实界面：Obsidian 分账号库 &amp; 纪实初剪工程</h3>
+    <div class="grid-2">
+      <figure class="img-fig">
+  <img src="assets/images/fs_obsidian.jpg" alt="Obsidian 双项目独立库：归档两项目 447 条核验作品（它栖湾 164 + 董老师 283，含衍生归档文件），开工不串味" loading="lazy" data-zoom="1" data-caption="Obsidian 双项目独立库：归档两项目 447 条核验作品（它栖湾 164 + 董老师 283，含衍生归档文件），开工不串味"/>
+  <figcaption><span>Obsidian 双项目独立库：归档两项目 447 条核验作品（它栖湾 164 + 董老师 283，含衍生归档文件），开工不串味</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/fs_timeline.jpg" alt="京西纪实剪辑工程：AI 先标出两小时跟拍里的问答与情绪点出初剪，我再回剪映精修到 2 分 57 秒" loading="lazy" data-zoom="1" data-caption="京西纪实剪辑工程：AI 先标出两小时跟拍里的问答与情绪点出初剪，我再回剪映精修到 2 分 57 秒"/>
+  <figcaption><span>京西纪实剪辑工程：AI 先标出两小时跟拍里的问答与情绪点出初剪，我再回剪映精修到 2 分 57 秒</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    </div>
+  </section>
+
+  <!-- ================= PART 3 ================= -->
+  <section id="part3">
+    <div class="sec-head">
+      <span class="sec-num">PART 03</span>
+      <h2>AI 工具、专属 Skill 与真机截图</h2>
+    </div>
+    <p class="note">这部分直接亮底牌：我平时能调用哪些工具和模型、自己写了哪些 <b>Skill</b> 和 <b>Markdown</b> 规范（内部真实业务语料已脱敏），以及每个自研/定制小工具长什么样。</p>
+
+    <h3 class="subsec">3.1 我能用的 AI 工具与技术栈</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>分类</th><th>我能直接上手的工具 / 框架</th><th>平时拿来干什么</th></tr></thead>
+        <tbody>
+          <tr><td><b>编排与代码剪辑</b></td><td>Codex · Remotion · Python / Node · 剪映草稿联动 · 飞书 CLI</td><td>长素材转写切片、自动出剪映初剪、代码做动效字幕与波形、飞书数据自动化</td></tr>
+          <tr><td><b>知识库与规则</b></td><td>Obsidian · Markdown 规范 · 自定义 Skill</td><td>分账号管语料与成片（447 条核验归档）、90 竞品与 23 条标杆爆款精拆、给团队做可复用标准</td></tr>
+          <tr><td><b>AIGC 与影音</b></td><td>即梦 · Seedance · LibTV · 飞影数字人 · 本地克隆音（开口定制）</td><td>建三视图/四视图母资产出连续视频、本人数字人补拍、声音克隆配旁白</td></tr>
+          <tr><td><b>自研与定制工具</b></td><td>生意透镜 · 拾句 · 冠豪录音工作室 · 羽集 · 发片台 · 小红书长图 · 公众号排版</td><td>商研选题、视频转写组稿、同稿盲听配音、素材检索、四平台统一投稿与图文出图</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="subsec">3.2 我写的专属 Skill 清单（专业词保留 · 内部规则脱敏）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Skill 方向</th><th>自建 Skill（保留原名）</th><th>解决什么问题</th><th>人工红线</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><b>商业调研与策划</b></td>
+            <td><code>business-research-analysis</code><br/><code>人群分析</code> · <code>content-planning-pipeline</code></td>
+            <td>快速跑完行业大盘、人群痛点与竞品拆解，出 HTML 报告</td>
+            <td>竞品链接由我自己筛完再拆，不让 AI 瞎找</td>
+          </tr>
+          <tr>
+            <td><b>垂类账号全案</b></td>
+            <td><code>dingding-topic</code> / <code>dingding-script</code><br/><code>dingding-edit</code> / <code>dingding-cover-title</code></td>
+            <td>把单个号的选题、写稿、剪辑表和封面规范定死</td>
+            <td>AI 只写画面看得到的事实，人物前后变化留给我核实</td>
+          </tr>
+          <tr>
+            <td><b>人物与科普写稿</b></td>
+            <td><code>person-story-script</code><br/><code>science-script</code> · <code>content-topic</code></td>
+            <td>去 AI 腔，写出前 5 秒抓人、口语顺、有反转的逐字稿</td>
+            <td>史料与原理必须有出处，不编造</td>
+          </tr>
+          <tr>
+            <td><b>影音与提示词</b></td>
+            <td><code>video-prompt-writing</code> · <code>personal-voice</code><br/><code>science-visual-explain</code> · <code>sound</code></td>
+            <td>按母资产编号写连续视频提示词、排克隆音气口、配真实音效</td>
+            <td>音效只选真实录制，不用合成音</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="code-box">
+      <div class="code-head">
+        <span>SKILL.md 规则结构示意（脱敏模板，已隐去真实业务语料与本地路径）</span>
+        <span>Markdown</span>
+      </div>
+      <pre><code>---
+name: account-script-skill
+description: &quot;单账号纪实逐字稿与改稿规范（脱敏结构示意）&quot;
+---
+
+# 1. 输入要求
+- 只读当前账号的 Obsidian 独立语料库，不混用其他账号的口癖和定位
+- 必填材料：选题卡 + 现场原声转写 + 关键画面时间码
+
+# 2. 写法约束
+- 开头 5 秒直接抛现场冲突或人物关系，不写空泛抒情铺垫
+- 受访者自己能讲清的话留原声，旁白只负责搭桥和留白
+
+# 3. 人工核查红线
+- 凡涉及人物前后变化、具体时间地点和商业承诺，AI 必须标 [待编导核实]
+- 输出交付：可配音逐字稿 + 带时间码的镜头建议表</code></pre>
+    </div>
+
+    <h3 class="subsec">3.3 自研与定制小工具真实界面截图</h3>
+    <p class="note"><b>生意透镜 &amp; 拾句：</b>生意透镜用来输入业务现状、快速诊断方向和出选题；拾句把参考视频、时间戳转写、多稿打分和精选组稿放在一个窗口里，一键导 TXT / SRT / JSON。</p>
+    <figure class="img-fig">
+  <img src="assets/images/fs_tool_lens.png" alt="生意透镜：输入门店/IP 业务现状 → 九维诊断与吸客选题推荐" loading="lazy" data-zoom="1" data-caption="生意透镜：输入门店/IP 业务现状 → 九维诊断与吸客选题推荐"/>
+  <figcaption><span>生意透镜：输入门店/IP 业务现状 → 九维诊断与吸客选题推荐</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    <div class="grid-2">
+      <figure class="img-fig">
+  <img src="assets/images/fs_tool_shiju_1.jpg" alt="拾句：视频同步时间戳转写与导出" loading="lazy" data-zoom="1" data-caption="拾句：视频同步时间戳转写与导出"/>
+  <figcaption><span>拾句：视频同步时间戳转写与导出</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/fs_tool_shiju_2.jpg" alt="拾句：多条对标文案同屏对比打分与组稿" loading="lazy" data-zoom="1" data-caption="拾句：多条对标文案同屏对比打分与组稿"/>
+  <figcaption><span>拾句：多条对标文案同屏对比打分与组稿</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    </div>
+
+    <p class="note"><b>冠豪录音工作室：</b>基于开源「开口」改的本地配音台，加了声音库管理和同稿盲听，同一句旁白听出最像我平时说话节奏的那版再用。</p>
+    <figure class="img-fig">
+  <img src="assets/images/fs_tool_voice.png" alt="冠豪录音工作室：声音库 + 参考录音 + 同稿盲听界面" loading="lazy" data-zoom="1" data-caption="冠豪录音工作室：声音库 + 参考录音 + 同稿盲听界面"/>
+  <figcaption><span>冠豪录音工作室：声音库 + 参考录音 + 同稿盲听界面</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <p class="note"><b>羽集、发片台 &amp; 图文工具：</b>羽集按项目管素材；发片台把同一条成片统一填进抖音、小红书、B站、视频号四个投稿页（另配了轻截、声笺、发布前检三个小工具）；下面两个用来做小红书手写长图和公众号自动排版。</p>
+    <div class="grid-2">
+      <figure class="img-fig">
+  <img src="assets/images/fs_tool_yuji.png" alt="羽集素材库：按项目与风格批量收藏检索" loading="lazy" data-zoom="1" data-caption="羽集素材库：按项目与风格批量收藏检索"/>
+  <figcaption><span>羽集素材库：按项目与风格批量收藏检索</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/fs_tool_publish.png" alt="四平台发片台：抖音 / 小红书 / B站 / 视频号统一投稿" loading="lazy" data-zoom="1" data-caption="四平台发片台：抖音 / 小红书 / B站 / 视频号统一投稿"/>
+  <figcaption><span>四平台发片台：抖音 / 小红书 / B站 / 视频号统一投稿</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    </div>
+    <div class="grid-2">
+      <figure class="img-fig">
+  <img src="assets/images/fs_tool_xhs.png" alt="小红书手写笔记长图：SOP 一键转手写图导 PNG" loading="lazy" data-zoom="1" data-caption="小红书手写笔记长图：SOP 一键转手写图导 PNG"/>
+  <figcaption><span>小红书手写笔记长图：SOP 一键转手写图导 PNG</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/fs_tool_wechat.png" alt="公众号排版助手：自动抓内容排版并推草稿箱" loading="lazy" data-zoom="1" data-caption="公众号排版助手：自动抓内容排版并推草稿箱"/>
+  <figcaption><span>公众号排版助手：自动抓内容排版并推草稿箱</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    </div>
+  </section>
+
+  <!-- ================= PART 4 ================= -->
+  <section id="part4">
+    <div class="sec-head">
+      <span class="sec-num">PART 04</span>
+      <h2>AIGC、数字人与 AI 成片选映</h2>
+    </div>
+
+    <h3 class="subsec hot">4.1 AIGC 剧情短片｜《蛋蛋・樱花树下的告别》（24 秒横屏）+ 完整母资产库</h3>
+    <p class="note">剪完那条千万播放的告别纪实片后，我一直记着主人说的旧枕头，就延展做了这条 24 秒横屏短片。为了不让猫、主人和玩具换个镜头就走形，先建了一整套 <b>17 张母资产</b>（宠物三视图、女主人四视图、双场景和道具），再按编号绑进视频节点生成。</p>
+
+    <div class="video-card">
+  <div class="video-head"><b>《蛋蛋・樱花树下的告别》</b><span class="video-badge">24 秒横屏 AIGC</span></div>
+  <div class="video-stage">
+    <video controls playsinline preload="metadata" poster="assets/posters/v04_dandan_24s.jpg">
+      <source src="assets/videos/v04_dandan_24s.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v04_dandan_24s.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">先建 17 张母资产锁定角色/场景/道具一致性，再进视频节点生成连续镜头</div>
+</div>
+    <figure class="img-fig">
+  <img src="assets/images/06_dandan_assets_bw.png" alt="核心母资产拆解：角色三视图/四视图 + 双场景 + 三件道具" loading="lazy" data-zoom="1" data-caption="核心母资产拆解：角色三视图/四视图 + 双场景 + 三件道具"/>
+  <figcaption><span>核心母资产拆解：角色三视图/四视图 + 双场景 + 三件道具</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    <figure class="img-fig">
+  <img src="assets/images/08_dandan_17_overview.jpg" alt="全套 17 张母资产总览（宠物 6 张 / 人物 4 张 / 场景 3 张 / 道具 3 张 / 光效 1 张）" loading="lazy" data-zoom="1" data-caption="全套 17 张母资产总览（宠物 6 张 / 人物 4 张 / 场景 3 张 / 道具 3 张 / 光效 1 张）"/>
+  <figcaption><span>全套 17 张母资产总览（宠物 6 张 / 人物 4 张 / 场景 3 张 / 道具 3 张 / 光效 1 张）</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+
+    <h3 class="subsec">4.2 代码化包装口播｜《英语有口音，谁在挑刺？》（圆窗纯音乐版 · 3 分 01 秒）</h3>
+    <p class="note">本人实拍出镜，英文示范段用本地克隆音补录，纯音乐配乐重混。剪映精剪完后，用 <b>Codex + Remotion</b> 全程代码化包装：包含开场文字、评论区气泡围攻、圆窗人物 + 三叉关系图、吞音 3D 声波、小人群集读、聊天气泡对比、人后大字抠像、弱读层级文字、圆窗人物 + 心理关系图、双轨声波对比与评论区输入框等 <b>12 类动态视觉</b>。</p>
+    <div class="grid-58-42">
+      <figure class="img-fig">
+  <img src="assets/images/fs_eng_cover.png" alt="《英语有口音，谁在挑刺？》定稿 4:3 横封" loading="lazy" data-zoom="1" data-caption="《英语有口音，谁在挑刺？》定稿 4:3 横封"/>
+  <figcaption><span>《英语有口音，谁在挑刺？》定稿 4:3 横封</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <div class="video-card">
+  <div class="video-head"><b>《英语有口音，谁在挑刺？》圆窗纯音乐版</b><span class="video-badge">3 分 01 秒 · Remotion</span></div>
+  <div class="video-stage portrait">
+    <video controls playsinline preload="metadata" poster="assets/posters/v05_english_remotion.jpg">
+      <source src="assets/videos/v05_english_remotion.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v05_english_remotion.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">本人实拍 + 本地克隆音 + 12 类代码动效包装 + 纯音乐混音</div>
+</div>
+    </div>
+    <div class="grid-4">
+      <figure class="img-fig">
+  <img src="assets/images/rm_01_title.jpg" alt="01 开场双行文字 + 手写英文" loading="lazy" data-zoom="1" data-caption="01 开场双行文字 + 手写英文"/>
+  <figcaption><span>01 开场双行文字 + 手写英文</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_02_murmur.jpg" alt="02 评论区气泡围攻" loading="lazy" data-zoom="1" data-caption="02 评论区气泡围攻"/>
+  <figcaption><span>02 评论区气泡围攻</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_03_round_branch.jpg" alt="03 圆窗人物 + 三叉关系图" loading="lazy" data-zoom="1" data-caption="03 圆窗人物 + 三叉关系图"/>
+  <figcaption><span>03 圆窗人物 + 三叉关系图</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_04_drop_t.jpg" alt="04 吞音高亮 + 3D 声波" loading="lazy" data-zoom="1" data-caption="04 吞音高亮 + 3D 声波"/>
+  <figcaption><span>04 吞音高亮 + 3D 声波</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_05_class_read.jpg" alt="05 小人群集读 + 音节敲下" loading="lazy" data-zoom="1" data-caption="05 小人群集读 + 音节敲下"/>
+  <figcaption><span>05 小人群集读 + 音节敲下</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_06_chat_natural.jpg" alt="06 聊天气泡对比（自然连读）" loading="lazy" data-zoom="1" data-caption="06 聊天气泡对比（自然连读）"/>
+  <figcaption><span>06 聊天气泡对比（自然连读）</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_07_chat_robot.jpg" alt="07 聊天气泡对比（生硬断读）" loading="lazy" data-zoom="1" data-caption="07 聊天气泡对比（生硬断读）"/>
+  <figcaption><span>07 聊天气泡对比（生硬断读）</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_08_rear_text.jpg" alt="08 人后大字抠像（「活人感」）" loading="lazy" data-zoom="1" data-caption="08 人后大字抠像（「活人感」）"/>
+  <figcaption><span>08 人后大字抠像（「活人感」）</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_09_weak_words.jpg" alt="09 弱读小词层级文字（of / for）" loading="lazy" data-zoom="1" data-caption="09 弱读小词层级文字（of / for）"/>
+  <figcaption><span>09 弱读小词层级文字（of / for）</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_10_round_gaze.jpg" alt="10 圆窗人物 + 心理关系图" loading="lazy" data-zoom="1" data-caption="10 圆窗人物 + 心理关系图"/>
+  <figcaption><span>10 圆窗人物 + 心理关系图</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_11_dual_wave.jpg" alt="11 两次发音双轨声波对比" loading="lazy" data-zoom="1" data-caption="11 两次发音双轨声波对比"/>
+  <figcaption><span>11 两次发音双轨声波对比</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+      <figure class="img-fig">
+  <img src="assets/images/rm_12_comment_input.jpg" alt="12 评论区输入框互动动效" loading="lazy" data-zoom="1" data-caption="12 评论区输入框互动动效"/>
+  <figcaption><span>12 评论区输入框互动动效</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    </div>
+
+    <h3 class="subsec">4.3 本人数字人口播｜《赵青与丹顶鹤》（35 秒）</h3>
+    <p class="note">拿本人形象和克隆音做的 <b>飞影数字人</b> 测试，后期统一压了字幕和色调，专门用来解决 IP 出差或档期卡死时的补拍需求。</p>
+    <div class="video-card">
+  <div class="video-head"><b>《赵青与丹顶鹤》｜梁冠豪本人数字人</b><span class="video-badge">35 秒 · 飞影数字人</span></div>
+  <div class="video-stage portrait">
+    <video controls playsinline preload="metadata" poster="assets/posters/v06_digital_human.jpg">
+      <source src="assets/videos/v06_digital_human.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v06_digital_human.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">本人数字形象 + 本地声音克隆</div>
+</div>
+
+    <h3 class="subsec">4.4 舞蹈人物故事全流程成片（8–13 分钟完整长片）</h3>
+    <p class="note">第二部分那套五步流跑出来的完整成片。AI 帮我理访谈、对旁白和出双封面，开头钩子、演出原声留白和片尾 30 秒舞作回顾全是我自己定的。</p>
+    <figure class="img-fig">
+  <img src="assets/images/fs_dance_wall.png" alt="同系列 4:3 彩色舞台封面墙" loading="lazy" data-zoom="1" data-caption="同系列 4:3 彩色舞台封面墙"/>
+  <figcaption><span>同系列 4:3 彩色舞台封面墙</span><span class="zoom-hint">点击放大</span></figcaption>
+</figure>
+    <div class="video-card">
+  <div class="video-head"><b>朱洁静《回到舞台》</b><span class="video-badge">8 分 10 秒</span></div>
+  <div class="video-stage">
+    <video controls playsinline preload="metadata" poster="assets/posters/v07_zhujiejing.jpg">
+      <source src="assets/videos/v07_zhujiejing.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v07_zhujiejing.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">从《幽兰》里轻轻抬手的瞬间切入，把重返舞台的代价讲透</div>
+</div>
+    <div class="grid-2">
+      <div class="video-card">
+  <div class="video-head"><b>唐诗逸《羽毛是用来飞翔的》</b><span class="video-badge">9 分 46 秒</span></div>
+  <div class="video-stage">
+    <video controls playsinline preload="metadata" poster="assets/posters/v08_tangshiyi.jpg">
+      <source src="assets/videos/v08_tangshiyi.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v08_tangshiyi.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">从停下来的一年切入，再看《记忆深处》怎样带出人物变化</div>
+</div>
+      <div class="video-card">
+  <div class="video-head"><b>黄豆豆《从鼓上的人到托鼓的人》</b><span class="video-badge">13 分 41 秒</span></div>
+  <div class="video-stage">
+    <video controls playsinline preload="metadata" poster="assets/posters/v09_huangdoudou.jpg">
+      <source src="assets/videos/v09_huangdoudou.mp4" type="video/mp4"/>
+      您的浏览器不支持 HTML5 视频播放，请直接打开 assets/videos/v09_huangdoudou.mp4 观看。
+    </video>
+  </div>
+  <div class="video-foot">06:58 停下旁白，留出雅典闭幕式演出原声</div>
+</div>
+    </div>
+
+    <div class="callout-end">
+      <b>面试现场可带电脑直接演示：</b>Obsidian 双项目知识库检索 · Skill 实际运行 · 生意透镜 / 拾句 / 录音工作室 / 发片台真机操作 · 90 竞品 HTML 交互报告完整版。
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <span>梁冠豪｜IP 内容负责人 · 资深 IP 编导 · AI+IP 操盘手</span>
+    <span>在线网页版 · 支持电脑与手机直接浏览与流式播片</span>
+  </footer>
+</main>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lbClose" title="关闭 (Esc)">×</button>
+  <button class="lightbox-nav lightbox-prev" id="lbPrev" title="上一张">‹</button>
+  <img id="lbImg" src="" alt=""/>
+  <div class="lightbox-cap" id="lbCap"></div>
+  <button class="lightbox-nav lightbox-next" id="lbNext" title="下一张">›</button>
+</div>
+
+<script>
+// 1. ScrollSpy for sticky top nav
+const sections = Array.from(document.querySelectorAll('main section[id]'));
+const navLinks = Array.from(document.querySelectorAll('#mainNav a'));
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.id;
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+    }
+  });
+}, { rootMargin: '-20% 0px -68% 0px', threshold: 0 });
+sections.forEach(s => observer.observe(s));
+
+// 2. Pause other videos when one starts playing
+const allVideos = Array.from(document.querySelectorAll('video'));
+allVideos.forEach(v => {
+  v.addEventListener('play', () => {
+    allVideos.forEach(other => { if (other !== v && !other.paused) other.pause(); });
+  });
+});
+
+// 3. Lightbox for all zoomable images
+const zoomImgs = Array.from(document.querySelectorAll('img[data-zoom="1"]'));
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+let curIdx = 0;
+
+function showLb(idx) {
+  curIdx = (idx + zoomImgs.length) % zoomImgs.length;
+  const el = zoomImgs[curIdx];
+  lbImg.src = el.src;
+  lbCap.textContent = (curIdx + 1) + ' / ' + zoomImgs.length + '　' + (el.dataset.caption || el.alt || '');
+  lb.classList.add('open');
+  lb.setAttribute('aria-hidden', 'false');
+}
+function closeLb() {
+  lb.classList.remove('open');
+  lb.setAttribute('aria-hidden', 'true');
+}
+zoomImgs.forEach((img, idx) => img.addEventListener('click', () => showLb(idx)));
+document.getElementById('lbClose').addEventListener('click', closeLb);
+document.getElementById('lbPrev').addEventListener('click', (e) => { e.stopPropagation(); showLb(curIdx - 1); });
+document.getElementById('lbNext').addEventListener('click', (e) => { e.stopPropagation(); showLb(curIdx + 1); });
+lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', (e) => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb();
+  if (e.key === 'ArrowLeft') showLb(curIdx - 1);
+  if (e.key === 'ArrowRight') showLb(curIdx + 1);
+});
+</script>
+</body>
+</html>
